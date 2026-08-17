@@ -1437,15 +1437,86 @@ a, button, input, select, textarea {
   box-shadow: 0 4px 12px rgba(26, 86, 219, 0.25);
 }
 
-/* Responsive adjustments for Lightbox */
-@media (max-width: 767.98px) {
-  .lightbox-btn { width: 38px; height: 38px; font-size: 1.1rem; }
-  .lightbox-close { top: 1rem; right: 1rem; }
-  .lightbox-prev { left: 0.5rem; }
-  .lightbox-next { right: 0.5rem; }
-  .lightbox-img { max-height: 65vh; }
-  .lightbox-title { font-size: 1rem; }
-  .lightbox-desc { font-size: 0.8rem; }
+/* Responsive adjustments for Lightbox & Touch Viewports */
+@media (hover: none) {
+  /* On touch screens, show a subtle preview badge overlay so mobile visitors know images are interactive */
+  .portfolio-img-wrap .preview-overlay {
+    opacity: 0.85;
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.75) 0%, transparent 60%);
+    align-items: flex-end;
+    padding-bottom: 0.75rem;
+  }
+  .preview-btn-icon {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.85rem;
+  }
 }
+
+@media (max-width: 767.98px) {
+  .lightbox-modal {
+    padding: 1rem 0.75rem;
+  }
+  .lightbox-btn { 
+    width: 40px; 
+    height: 40px; 
+    font-size: 1.1rem; 
+    background: rgba(15, 23, 42, 0.7);
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+  .lightbox-close { 
+    top: 0.85rem; 
+    right: 0.85rem; 
+  }
+  .lightbox-prev { 
+    left: 0.4rem; 
+  }
+  .lightbox-next { 
+    right: 0.4rem; 
+  }
+  .lightbox-img { 
+    max-height: 60vh; 
+    max-width: 94vw; 
+  }
+  .lightbox-title { 
+    font-size: 0.98rem; 
+  }
+  .lightbox-desc { 
+    font-size: 0.78rem; 
+    line-height: 1.4;
+  }
+  .portfolio-card-body {
+    padding: 1.15rem;
+  }
+  .portfolio-filter-nav {
+    gap: 0.35rem;
+    margin-bottom: 1.75rem;
+  }
+  .portfolio-filter-btn {
+    padding: 0.4rem 0.95rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .portfolio-card-img {
+    aspect-ratio: 16 / 10;
+  }
+  .lightbox-dialog {
+    max-width: 98vw;
+  }
+  .lightbox-img {
+    max-height: 55vh;
+  }
+  .lightbox-prev, .lightbox-next {
+    top: auto;
+    bottom: 1rem;
+    transform: none;
+  }
+  .lightbox-prev { left: 1.5rem; }
+  .lightbox-next { right: 1.5rem; }
+  .lightbox-prev:hover { transform: scale(1.1); }
+  .lightbox-next:hover { transform: scale(1.1); }
+}
+
 
 
