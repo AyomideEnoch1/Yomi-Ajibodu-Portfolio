@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expertise | Yomi Ajibodu — Curriculum &amp; Learning Designer</title>
+  <meta name="description" content="Explore Yomi Ajibodu's expertise in curriculum design, instructional design, training &amp; development, educational leadership, and digital learning." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Expertise | Yomi Ajibodu — Curriculum &amp; Learning Designer" />
+  <meta property="og:description" content="Twenty years of building learning that lasts — across K–12 education, corporate training, and digital learning environments." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/png" href="image/Yomi%20Ajibodu.png">
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+  <!-- Shared Design System -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    /* ── Page-specific overrides ─────────────────────────────────── */
+
+    /* Philosophy pullquote */
+    .philosophy-quote {
+      background: var(--grad);
+      border-radius: var(--radius-lg);
+      padding: 3rem 2.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .philosophy-quote::before {
+      content: '\201C';
+      font-size: 14rem;
+      font-weight: 900;
+      color: rgba(255,255,255,0.08);
+      position: absolute;
+      top: -2rem;
+      left: 1rem;
+      line-height: 1;
+      pointer-events: none;
+      font-family: Georgia, serif;
+    }
+    .philosophy-quote blockquote {
+      font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.5;
+      margin: 0;
+      position: relative;
+      z-index: 1;
+    }
+    .philosophy-quote .quote-attr {
+      margin-top: 1.5rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.75);
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Philosophy cards */
+    .philosophy-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+      display: flex;
+      align-items: flex-start;
+      gap: 1.1rem;
+    }
+    .philosophy-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-premium);
+      border-color: var(--accent);
+    }
+    .philosophy-card-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-md);
+      background: rgba(124,58,237,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: var(--transition);
+    }
+    .philosophy-card:hover .philosophy-card-icon {
+      background: var(--grad);
+      color: #fff;
+    }
+    .philosophy-card h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+    .philosophy-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    /* ── Timeline ───────────────────────────────────────────────── */
+    .timeline-wrap {
+      position: relative;
+      padding: 1rem 0 2rem;
+    }
+    .timeline-track {
+      display: flex;
+      gap: 0;
+      position: relative;
+    }
+    .timeline-track::before {
+      content: '';
+      position: absolute;
+      top: 28px;
+      left: 10%;
+      right: 10%;
+      height: 3px;
+      background: var(--grad);
+      border-radius: 2px;
+      z-index: 0;
+    }
+    .timeline-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 0 0.5rem;
+      position: relative;
+      z-index: 1;
+    }
+    .timeline-dot {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #7c3aed 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 4px var(--bg), 0 6px 20px rgba(37, 99, 235, 0.35);
+      margin-bottom: 1rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      z-index: 3;
+      flex-shrink: 0;
+    }
+    .timeline-dot i {
+      color: #ffffff !important;
+      font-size: 1.45rem !important;
+      line-height: 1 !important;
+      display: inline-block !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      z-index: 5 !important;
+    }
+    .timeline-item:hover .timeline-dot {
+      transform: scale(1.18);
+      box-shadow: 0 0 0 4px var(--bg), 0 10px 28px rgba(124, 58, 237, 0.55);
+    }
+    .timeline-year {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+    .timeline-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+      margin-bottom: 0.35rem;
+    }
+    .timeline-desc {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    @media (max-width: 767px) {
+      .timeline-track {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .timeline-track::before {
+        top: 0;
+        bottom: 0;
+        left: 28px;
+        right: auto;
+        width: 3px;
+        height: auto;
+      }
+      .timeline-item {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+        gap: 1.25rem;
+      }
+      .timeline-dot {
+        flex-shrink: 0;
+        margin-bottom: 0;
+      }
+    }
+
+    /* ── CTA Section ────────────────────────────────────────────── */
+    .expertise-cta {
+      background: var(--grad);
+      border-radius: var(--radius-lg);
+      padding: 4rem 3rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .expertise-cta::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='1.5' fill='rgba(255,255,255,0.08)'/%3E%3C/svg%3E") repeat;
+      pointer-events: none;
+    }
+    .expertise-cta h2 { color: #fff; font-size: clamp(1.5rem, 3vw, 2.25rem); position: relative; z-index: 1; }
+    .expertise-cta p { color: rgba(255,255,255,0.82); position: relative; z-index: 1; }
+    .expertise-cta .cta-actions { position: relative; z-index: 1; }
+
+    .btn-cta-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(255,255,255,0.18);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1.5px solid rgba(255,255,255,0.55);
+      color: #fff !important;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.85rem 2rem;
+      border-radius: var(--radius-pill);
+      text-decoration: none !important;
+      transition: var(--transition);
+    }
+    .btn-cta-light:hover {
+      background: rgba(255,255,255,0.3);
+      border-color: rgba(255,255,255,0.9);
+      transform: translateY(-3px);
+    }
+    .btn-cta-solid {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: #fff;
+      color: var(--accent) !important;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.85rem 2rem;
+      border-radius: var(--radius-pill);
+      text-decoration: none !important;
+      transition: var(--transition);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    }
+    .btn-cta-solid:hover {
+      background: var(--text);
+      color: #fff !important;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    }
+
+    /* Stagger animation helpers — handled gracefully by GSAP */
+    .gsap-fade-up, .gsap-fade-left, .gsap-fade-right { transition: opacity 0.3s ease, transform 0.3s ease; }
+
+    /* Tools section label */
+    .tools-section-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+    }
+
+    /* Section spacing */
+    .section-py { padding-top: 5rem; padding-bottom: 5rem; }
+    @media (max-width: 767px) { .section-py { padding-top: 3.5rem; padding-bottom: 3.5rem; } }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  NAVBAR                                                     -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-md navbar-light bg-white sticky-top w-100">
+    <div class="container-fluid px-3 px-lg-5">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-bookmark-heart-fill me-2"></i>Yomi Ajibodu
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+        aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto mb-2 mb-md-0 align-items-center gap-1 gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="expertise.html" aria-current="page">Expertise</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center mt-2 mt-md-0 justify-content-center">
+          <a href="contact.html" style="text-decoration:none;">
+            <button class="btn-grad py-2 px-3 fs-6" style="border-radius: var(--radius-md);">
+              <i class="bi bi-send-fill me-1"></i> Contact Me
+            </button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  PAGE HERO                                                  -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="container position-relative" style="z-index:2;">
+      <nav class="page-breadcrumb" aria-label="breadcrumb">
+        <a href="index.html"><i class="bi bi-house-fill me-1"></i>Home</a>
+        <i class="bi bi-chevron-right"></i>
+        <span>Expertise</span>
+      </nav>
+
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="hero-badge mb-3" style="background:rgba(255,255,255,0.15); color:#fff; width:fit-content;">
+            <i class="bi bi-award-fill me-2"></i> 20+ Years of Learning Design Excellence
+          </div>
+          <h1 class="mb-3">Expertise &amp; Learning Design Practice</h1>
+          <p class="lead" style="color:rgba(255,255,255,0.88); max-width:620px; font-size:1.08rem; line-height:1.75;">
+            Twenty years of curriculum development and instructional design across K&ndash;12, corporate training, and digital environments.
+          </p>
+        </div>
+        <div class="col-lg-5">
+          <div class="d-flex flex-wrap gap-3 justify-content-lg-end justify-content-start mt-2">
+            <div class="text-center" style="background:rgba(255,255,255,0.12); border:1.5px solid rgba(255,255,255,0.25); border-radius:var(--radius-md); padding:1.1rem 1.5rem; backdrop-filter:blur(10px); min-width:100px;">
+              <div style="font-size:1.85rem; font-weight:900; color:#fff; line-height:1;">20+</div>
+              <div style="font-size:0.72rem; font-weight:600; color:rgba(255,255,255,0.75); margin-top:0.3rem; text-transform:uppercase; letter-spacing:0.04em;">Years Exp.</div>
+            </div>
+            <div class="text-center" style="background:rgba(255,255,255,0.12); border:1.5px solid rgba(255,255,255,0.25); border-radius:var(--radius-md); padding:1.1rem 1.5rem; backdrop-filter:blur(10px); min-width:100px;">
+              <div style="font-size:1.85rem; font-weight:900; color:#fff; line-height:1;">6</div>
+              <div style="font-size:0.72rem; font-weight:600; color:rgba(255,255,255,0.75); margin-top:0.3rem; text-transform:uppercase; letter-spacing:0.04em;">Core Domains</div>
+            </div>
+            <div class="text-center" style="background:rgba(255,255,255,0.12); border:1.5px solid rgba(255,255,255,0.25); border-radius:var(--radius-md); padding:1.1rem 1.5rem; backdrop-filter:blur(10px); min-width:100px;">
+              <div style="font-size:1.85rem; font-weight:900; color:#fff; line-height:1;">K&ndash;12</div>
+              <div style="font-size:0.72rem; font-weight:600; color:rgba(255,255,255,0.75); margin-top:0.3rem; text-transform:uppercase; letter-spacing:0.04em;">to Corporate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  SECTION 1 — CORE EXPERTISE AREAS                          -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section id="expertise-areas" class="section-py">
+    <div class="container">
+
+      <div class="text-center mb-5 gsap-fade-up">
+        <div class="section-label">What I Do Best</div>
+        <h2 class="section-heading" style="display:inline-block;">Core Expertise Areas</h2>
+        <p class="mt-3 mx-auto" style="max-width:580px; font-size:1rem;">
+          From designing K&ndash;12 curricula to building corporate onboarding programs, here is where I bring practical impact.
+        </p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- 1. Curriculum Design -->
+        <div class="col-md-6 col-xl-4 gsap-fade-up">
+          <div class="expertise-card">
+            <div class="expertise-icon">
+              <i class="bi bi-journal-richtext"></i>
+            </div>
+            <h3>Curriculum Design</h3>
+            <p style="font-size:0.88rem; margin-bottom:1rem;">Crafting structured, standards-aligned learning experiences from concept to classroom.</p>
+            <ul>
+              <li>Standards alignment</li>
+              <li>Scope &amp; sequence</li>
+              <li>Learning objectives</li>
+              <li>Assessment design</li>
+              <li>Curriculum mapping</li>
+              <li>Lesson framework development</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2. Instructional Design -->
+        <div class="col-md-6 col-xl-4 gsap-fade-up">
+          <div class="expertise-card">
+            <div class="expertise-icon">
+              <i class="bi bi-diagram-3"></i>
+            </div>
+            <h3>Instructional Design</h3>
+            <p style="font-size:0.88rem; margin-bottom:1rem;">Applying evidence-based models to architect learner journeys that drive real outcomes.</p>
+            <ul>
+              <li>ADDIE model</li>
+              <li>Bloom's Taxonomy</li>
+              <li>Learning experience design</li>
+              <li>Needs analysis</li>
+              <li>Learner-centered design</li>
+              <li>Universal Design for Learning (UDL)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3. Training & Development -->
+        <div class="col-md-6 col-xl-4 gsap-fade-up">
+          <div class="expertise-card">
+            <div class="expertise-icon">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <h3>Training &amp; Development</h3>
+            <p style="font-size:0.88rem; margin-bottom:1rem;">Designing workforce training that builds capability, confidence, and measurable performance.</p>
+            <ul>
+              <li>Employee onboarding</li>
+              <li>Leadership development</li>
+              <li>Facilitator training</li>
+              <li>Training-of-trainers (TOT)</li>
+              <li>Workshop design</li>
+              <li>Impact evaluation</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4. Digital Learning & eLearning -->
+        <div class="col-md-6 col-xl-4 gsap-fade-up">
+          <div class="expertise-card">
+            <div class="expertise-icon">
+              <i class="bi bi-laptop"></i>
+            </div>
+            <h3>Digital Learning &amp; eLearning</h3>
+            <p style="font-size:0.88rem; margin-bottom:1rem;">Creating engaging digital experiences that scale across platforms and learner contexts.</p>
+            <ul>
+              <li>Storyboarding</li>
+              <li>Microlearning design</li>
+              <li>Interaction design</li>
+              <li>LMS administration</li>
+              <li>Performance support tools</li>
+              <li>Multimedia integration</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5. Educational Leadership -->
+        <div class="col-md-6 col-xl-4 gsap-fade-up">
+          <div class="expertise-card">
+            <div class="expertise-icon">
+              <i class="bi bi-building"></i>
+            </div>
+            <h3>Educational Leadership</h3>
+            <p style="font-size:0.88rem; margin-bottom:1rem;">Guiding institutions and teams toward learner-centered, data-informed educational excellence.</p>
+            <ul>
+              <li>School curriculum development</li>
+              <li>Teacher professional development</li>
+              <li>Instructional coaching</li>
+              <li>Accreditation support</li>
+              <li>Strategic planning</li>
+              <li>Educational program management</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 6. Assessment & Evaluation -->
+        <div class="col-md-6 col-xl-4 gsap-fade-up">
+          <div class="expertise-card">
+            <div class="expertise-icon">
+              <i class="bi bi-clipboard-data"></i>
+            </div>
+            <h3>Assessment &amp; Evaluation</h3>
+            <p style="font-size:0.88rem; margin-bottom:1rem;">Measuring what matters — from learner mastery to program-level impact and ROI.</p>
+            <ul>
+              <li>Formative &amp; summative assessment</li>
+              <li>Kirkpatrick evaluation model</li>
+              <li>Learning analytics</li>
+              <li>Rubric design</li>
+              <li>Performance measurement</li>
+              <li>Data-driven decision making</li>
+            </ul>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  SECTION 2 — TOOLS & METHODS                               -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section id="tools-methods" class="alt-bg section-py">
+    <div class="container">
+
+      <div class="text-center mb-5 gsap-fade-up">
+        <div class="section-label">Toolkit</div>
+        <h2 class="section-heading" style="display:inline-block;">Tools &amp; Methods</h2>
+        <p class="mt-3 mx-auto" style="max-width:560px; font-size:1rem;">
+          The platforms, software, and proven frameworks I rely on to design, build, and evaluate learning experiences.
+        </p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Software & Platforms -->
+        <div class="col-lg-6 gsap-fade-left">
+          <div class="p-4 h-100" style="background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius-lg); box-shadow:var(--shadow-md);">
+            <div class="d-flex align-items-center gap-2 mb-4">
+              <div style="width:40px;height:40px;border-radius:var(--radius-sm);background:rgba(26,86,219,0.1);display:flex;align-items:center;justify-content:center;">
+                <i class="bi bi-tools" style="color:var(--primary);font-size:1.1rem;"></i>
+              </div>
+              <span class="tools-section-label mb-0" style="font-size:0.85rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--text);">Software &amp; Platforms</span>
+            </div>
+            <div class="tools-grid">
+              <span class="tool-chip"><i class="bi bi-play-btn-fill"></i> Articulate Storyline</span>
+              <span class="tool-chip"><i class="bi bi-google"></i> Google Workspace</span>
+              <span class="tool-chip"><i class="bi bi-microsoft"></i> Microsoft Office Suite</span>
+              <span class="tool-chip"><i class="bi bi-palette-fill"></i> Canva</span>
+              <span class="tool-chip"><i class="bi bi-camera-video-fill"></i> Zoom</span>
+              <span class="tool-chip"><i class="bi bi-mortarboard-fill"></i> LMS Platforms</span>
+              <span class="tool-chip"><i class="bi bi-sticky-fill"></i> Miro / Jamboard</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design Frameworks & Methods -->
+        <div class="col-lg-6 gsap-fade-right">
+          <div class="p-4 h-100" style="background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius-lg); box-shadow:var(--shadow-md);">
+            <div class="d-flex align-items-center gap-2 mb-4">
+              <div style="width:40px;height:40px;border-radius:var(--radius-sm);background:rgba(124,58,237,0.1);display:flex;align-items:center;justify-content:center;">
+                <i class="bi bi-lightbulb-fill" style="color:var(--accent);font-size:1.1rem;"></i>
+              </div>
+              <span class="tools-section-label mb-0" style="font-size:0.85rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--text);">Design Frameworks &amp; Methods</span>
+            </div>
+            <div class="tools-grid">
+              <span class="tool-chip"><i class="bi bi-diagram-2-fill"></i> ADDIE</span>
+              <span class="tool-chip"><i class="bi bi-arrow-counterclockwise"></i> Backward Design</span>
+              <span class="tool-chip"><i class="bi bi-layers-fill"></i> Bloom's Taxonomy</span>
+              <span class="tool-chip"><i class="bi bi-bar-chart-steps"></i> Kirkpatrick Model</span>
+              <span class="tool-chip"><i class="bi bi-people-fill"></i> UDL</span>
+              <span class="tool-chip"><i class="bi bi-arrow-repeat"></i> SAM Model</span>
+              <span class="tool-chip"><i class="bi bi-kanban-fill"></i> Agile Learning Design</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  SECTION 3 — APPROACH & PHILOSOPHY                         -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section id="philosophy" class="section-py">
+    <div class="container">
+
+      <div class="text-center mb-5 gsap-fade-up">
+        <div class="section-label">My Perspective</div>
+        <h2 class="section-heading" style="display:inline-block;">Approach &amp; Philosophy</h2>
+      </div>
+
+      <div class="row g-5 align-items-stretch">
+
+        <!-- LEFT: Pullquote -->
+        <div class="col-lg-5 gsap-fade-left">
+          <div class="philosophy-quote h-100 d-flex flex-column justify-content-center">
+            <blockquote>
+              "Designing learning that meets people where they are and drives real growth."
+            </blockquote>
+            <div class="quote-attr mt-4">
+              <span class="d-inline-flex align-items-center gap-2">
+                <img src="image/Yomi Ajibodu.png" alt="Yomi Ajibodu"
+                     style="width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,0.45);" />
+                <span>
+                  <strong style="color:#fff;display:block;font-size:0.92rem;">Yomi Ajibodu, M.Ed.</strong>
+                  <span style="font-size:0.78rem;">Curriculum &amp; Learning Designer</span>
+                </span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Philosophy cards -->
+        <div class="col-lg-7 gsap-fade-right">
+          <div class="d-flex flex-column gap-3 h-100 justify-content-center">
+
+            <!-- Learner-Centered -->
+            <div class="philosophy-card">
+              <div class="philosophy-card-icon">
+                <i class="bi bi-person-heart"></i>
+              </div>
+              <div>
+                <h4>Learner-Centered</h4>
+                <p>Every design decision starts with the learner's needs and prior knowledge, creating practical experiences that connect directly to real tasks.</p>
+              </div>
+            </div>
+
+            <!-- Evidence-Based -->
+            <div class="philosophy-card">
+              <div class="philosophy-card-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <div>
+                <h4>Evidence-Based</h4>
+                <p>I ground every design in proven cognitive science, learning theory, and continuous evaluation frameworks.</p>
+              </div>
+            </div>
+
+            <!-- Collaborative -->
+            <div class="philosophy-card">
+              <div class="philosophy-card-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <div>
+                <h4>Collaborative</h4>
+                <p>Great learning design is never built in isolation. I work closely with subject-matter experts, stakeholders, and end-users to co-create solutions that are practical, adopted, and sustainable.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  SECTION 4 — EXPERIENCE HIGHLIGHTS / TIMELINE              -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section id="experience" class="alt-bg section-py">
+    <div class="container">
+
+      <div class="text-center mb-5 gsap-fade-up">
+        <div class="section-label">Career Journey</div>
+        <h2 class="section-heading" style="display:inline-block;">Experience Highlights</h2>
+        <p class="mt-3 mx-auto" style="max-width:560px; font-size:1rem;">
+          A career spanning classrooms, corporate boardrooms, and digital learning environments.
+        </p>
+      </div>
+
+      <div class="timeline-wrap">
+        <div class="timeline-track" id="timelineTrack">
+
+          <!-- Milestone 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="bi bi-award-fill"></i>
+            </div>
+            <div>
+              <div class="timeline-year">Foundation</div>
+              <div class="timeline-title">20+ Years in Education</div>
+              <div class="timeline-desc">Two decades across K&ndash;12, higher education, and workforce settings designing effective learning.</div>
+            </div>
+          </div>
+
+          <!-- Milestone 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="bi bi-building-fill"></i>
+            </div>
+            <div>
+              <div class="timeline-year">School Leadership</div>
+              <div class="timeline-title">Royal Choice Schools Curriculum</div>
+              <div class="timeline-desc">Led end-to-end curriculum development, aligning programs with national standards and improving academic outcomes schoolwide.</div>
+            </div>
+          </div>
+
+          <!-- Milestone 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="bi bi-briefcase-fill"></i>
+            </div>
+            <div>
+              <div class="timeline-year">Workforce</div>
+              <div class="timeline-title">Corporate Training &amp; Workforce Dev.</div>
+              <div class="timeline-desc">Designed and facilitated training for organizations from onboarding to leadership development.</div>
+            </div>
+          </div>
+
+          <!-- Milestone 4 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="bi bi-person-badge-fill"></i>
+            </div>
+            <div>
+              <div class="timeline-year">Consulting</div>
+              <div class="timeline-title">Instructional Design Consulting</div>
+              <div class="timeline-desc">Partnered with schools, nonprofits, and companies as an independent consultant to audit, redesign, and strengthen learning programs.</div>
+            </div>
+          </div>
+
+          <!-- Milestone 5 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="bi bi-laptop-fill"></i>
+            </div>
+            <div>
+              <div class="timeline-year">Digital Era</div>
+              <div class="timeline-title">Digital Learning Design</div>
+              <div class="timeline-desc">Creating scalable eLearning experiences, microlearning modules, and interactive digital content that meets learners anywhere, anytime.</div>
+            </div>
+          </div>
+
+        </div><!-- /timeline-track -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  CTA SECTION                                               -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section class="section-py">
+    <div class="container">
+      <div class="expertise-cta gsap-fade-up">
+        <h2 class="mb-3">Ready to design something together?</h2>
+        <p class="mb-4 mx-auto" style="font-size:1.05rem; max-width:520px;">
+          Whether you need curriculum built from scratch, an eLearning course, or a training strategy, let us discuss how to achieve your goals.
+        </p>
+        <div class="cta-actions d-flex flex-wrap gap-3 justify-content-center align-items-center">
+          <a href="portfolio.html" class="btn-cta-solid">
+            <i class="bi bi-grid-1x2-fill"></i> View My Portfolio
+          </a>
+          <a href="contact.html" class="btn-cta-light">
+            <i class="bi bi-send-fill"></i> Get in Touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  FOOTER                                                     -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <footer class="border-top py-4">
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-4">
+          <div class="footer-brand">
+            <i class="bi bi-bookmark-heart-fill me-2" style="color: var(--accent);"></i>Yomi Ajibodu
+          </div>
+          <div class="footer-tagline mt-1">Curriculum &amp; Learning Designer</div>
+        </div>
+        <div class="col-md-4 text-center">
+          <nav class="footer-nav justify-content-center">
+            <a href="index.html">Home</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="expertise.html">Expertise</a>
+            <a href="about.html">About</a>
+            <a href="resume.html">Resume</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <div class="d-flex gap-2 justify-content-md-end justify-content-center">
+            <a href="https://www.linkedin.com/in/oluwayomi-ajibodu-6128a228b?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" class="social-links"><i class="bi bi-linkedin"></i></a>
+            <a href="https://youtube.com/@yomiajibodu?si=ofAuA--UgqbT9U2-" target="_blank" class="social-links"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.tiktok.com/@yomi.ajibodu?_r=1&_t=ZP-94Kf66LfWYR" target="_blank" class="social-links"><i class="bi bi-tiktok"></i></a>
+            <a href="https://www.facebook.com/share/1BZFVyGYr7/?mibextid=wwXIfr" target="_blank" class="social-links"><i class="bi bi-facebook"></i></a>
+          </div>
+          <div class="mt-2" style="font-size:0.8rem; color: var(--muted);">© 2025 Yomi Ajibodu. All rights reserved.</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  FLOATING WIDGETS                                           -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+
+  <!-- Dark Mode Toggle -->
+  <div class="toggleIcon" id="themeToggle">
+    <img id="toggleIconImg" src="image/icons8-moon-100.png" alt="Toggle dark mode" />
+  </div>
+
+  <!-- Scroll to Top -->
+  <a href="#" class="scroll-top" id="scrollTop"><i class="bi bi-arrow-up"></i></a>
+
+  <!-- WhatsApp Chat Bubble -->
+  <div class="chat-bubble" onclick="toggleChat()" title="Chat with Yomi"><i class="bi bi-chat-dots-fill"></i></div>
+  <div class="chat-popup" id="chatPopup">
+    <div class="chat-header">
+      <p class="fw-bold mb-0 text-white">Chat with Yomi's Team</p>
+      <p class="small mb-0" style="color:rgba(255,255,255,.6);">Typically replies within a few hours</p>
+    </div>
+    <div class="chat-body">
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg">Hi! How can I help you today? Ask about learning design services, consulting, or collaboration.</div>
+      </div>
+      <div class="chat-input-row">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Type a message…" onkeydown="if(event.key==='Enter')sendChat()" />
+        <button class="chat-send" onclick="sendChat()"><i class="bi bi-send-fill"></i></button>
+      </div>
+      <p class="text-muted small mt-2 mb-0 text-center">Messages forwarded to WhatsApp</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!--  SCRIPTS                                                    -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <script>
+    // ── Scroll to Top ───────────────────────────────────────────
+    const scrollTopBtn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+    });
+
+    // ── WhatsApp Chat ───────────────────────────────────────────
+    const WHATSAPP_NUMBER = '2348027748585';
+    function toggleChat() {
+      document.getElementById('chatPopup').classList.toggle('open');
+    }
+    function sendChat() {
+      const input = document.getElementById('chatInput');
+      const msg = input.value.trim();
+      if (!msg) return;
+      const msgs = document.getElementById('chatMessages');
+      msgs.innerHTML += '<div class="chat-msg text-end" style="background:rgba(26,86,219,.1);margin-left:auto;max-width:80%;">' + msg + '</div>';
+      input.value = '';
+      msgs.scrollTop = msgs.scrollHeight;
+      setTimeout(() => {
+        msgs.innerHTML += '<div class="chat-msg" style="max-width:80%;">Thanks! Click below to continue on WhatsApp &#x1F7E2;<br><br><a href="https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg) + '" target="_blank" style="display:inline-block;background:#25D366;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:13px;"><i class="bi bi-whatsapp me-1"></i>Continue on WhatsApp</a></div>';
+        msgs.scrollTop = msgs.scrollHeight;
+      }, 1000);
+    }
+
+    // ── Dark Mode ───────────────────────────────────────────────
+    const toggleIcon = document.querySelector('.toggleIcon');
+    const toggleIconImg = document.getElementById('toggleIconImg');
+    const imgBase = 'image/';
+
+    if (localStorage.getItem('theme') === 'dark') {
+      document.body.classList.add('dark-mode');
+      if (toggleIconImg) toggleIconImg.src = imgBase + 'icons8-sun-100.png';
+    }
+    toggleIcon.addEventListener('click', () => {
+      const isDark = document.body.classList.toggle('dark-mode');
+      if (toggleIconImg) toggleIconImg.src = isDark ? imgBase + 'icons8-sun-100.png' : imgBase + 'icons8-moon-100.png';
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+
+    // ── Active Nav Link ─────────────────────────────────────────
+    document.querySelectorAll('.nav-link').forEach(link => {
+      if (link.getAttribute('href') === window.location.pathname.split('/').pop() ||
+          (window.location.pathname.endsWith('/') && link.getAttribute('href') === 'index.html')) {
+        link.classList.add('active');
+      }
+    });
+
+    // ── GSAP ScrollTrigger Animations ──────────────────────────
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Fade-up elements (staggered in groups)
+    gsap.utils.toArray('.gsap-fade-up').forEach((el, i) => {
+      gsap.to(el, {
+        opacity: 1,
+        y: 0,
+        duration: 0.72,
+        ease: 'power3.out',
+        delay: (i % 6) * 0.07,
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 89%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+
+    // Fade-left
+    gsap.utils.toArray('.gsap-fade-left').forEach(el => {
+      gsap.to(el, {
+        opacity: 1,
+        x: 0,
+        duration: 0.8,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 88%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+
+    // Fade-right
+    gsap.utils.toArray('.gsap-fade-right').forEach(el => {
+      gsap.to(el, {
+        opacity: 1,
+        x: 0,
+        duration: 0.8,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 88%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+
+    // Expertise cards individual stagger
+    gsap.utils.toArray('.expertise-card').forEach((card, i) => {
+      gsap.from(card, {
+        opacity: 0,
+        y: 50,
+        duration: 0.65,
+        ease: 'power3.out',
+        delay: i * 0.1,
+        scrollTrigger: {
+          trigger: card,
+          start: 'top 92%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+
+    // Tool chips pop-in stagger
+    gsap.utils.toArray('.tool-chip').forEach((chip, i) => {
+      gsap.from(chip, {
+        opacity: 0,
+        scale: 0.8,
+        duration: 0.38,
+        ease: 'back.out(1.7)',
+        delay: i * 0.05,
+        scrollTrigger: {
+          trigger: chip,
+          start: 'top 93%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+
+    // Philosophy cards stagger
+    gsap.utils.toArray('.philosophy-card').forEach((card, i) => {
+      gsap.from(card, {
+        opacity: 0,
+        x: 40,
+        duration: 0.6,
+        ease: 'power3.out',
+        delay: i * 0.15,
+        scrollTrigger: {
+          trigger: card,
+          start: 'top 91%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+
+    // Timeline items stagger from single trigger
+    gsap.utils.toArray('.timeline-item').forEach((item, i) => {
+      gsap.from(item, {
+        opacity: 0,
+        y: 35,
+        duration: 0.6,
+        ease: 'power3.out',
+        delay: i * 0.14,
+        scrollTrigger: {
+          trigger: '#timelineTrack',
+          start: 'top 86%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+
+    // Timeline dots pop-in
+    gsap.utils.toArray('.timeline-dot').forEach((dot, i) => {
+      gsap.from(dot, {
+        scale: 0,
+        duration: 0.42,
+        ease: 'back.out(2)',
+        delay: 0.18 + i * 0.14,
+        scrollTrigger: {
+          trigger: '#timelineTrack',
+          start: 'top 86%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+
+    // CTA block entrance
+    gsap.from('.expertise-cta', {
+      opacity: 0,
+      scale: 0.97,
+      duration: 0.8,
+      ease: 'power3.out',
+      scrollTrigger: {
+        trigger: '.expertise-cta',
+        start: 'top 88%',
+        toggleActions: 'play none none none'
+      }
+    });
+
+    // Hero stats cards stagger on page load
+    gsap.from('.page-hero .col-lg-5 [style*="background:rgba(255,255,255,0.12)"]', {
+      opacity: 0,
+      y: 20,
+      duration: 0.6,
+      stagger: 0.12,
+      ease: 'power3.out',
+      delay: 0.5
+    });
+  </script>
+
+</body>
+</html>
