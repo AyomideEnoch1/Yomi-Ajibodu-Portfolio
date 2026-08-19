@@ -500,7 +500,7 @@
                 </div>
                 <div class="d-flex align-items-center gap-2">
                   <i class="bi bi-geo-alt-fill" style="color:#10b981;font-size:1.2rem;"></i>
-                  <span style="font-size:0.9rem;font-weight:600;color:var(--text);">United States &amp; Nigeria</span>
+                  <span style="font-size:0.9rem;font-weight:600;color:var(--text);">Lagos, Nigeria</span>
                 </div>
                 <div class="d-flex align-items-center gap-2">
                   <i class="bi bi-check-circle-fill" style="color:#10b981;font-size:1.2rem;"></i>
@@ -696,7 +696,7 @@
           </div>
           <div>
             <strong>Location</strong>
-            <span>Based in The United States (US)</span>
+            <span>Based in Lagos, Nigeria</span>
           </div>
         </div>
 
@@ -849,29 +849,29 @@
     gsap.registerPlugin(ScrollTrigger);
 
     gsap.utils.toArray('.gsap-fade').forEach(el => {
-      gsap.to(el, {
-        opacity: 1, y: 0, duration: 0.8, ease: 'power3.out',
+      gsap.from(el, {
+        opacity: 0, y: 35, duration: 0.75, ease: 'power2.out',
         scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
       });
     });
 
     gsap.utils.toArray('.gsap-fade-left').forEach(el => {
-      gsap.to(el, {
-        opacity: 1, x: 0, duration: 0.85, ease: 'power3.out',
+      gsap.from(el, {
+        opacity: 0, x: -40, duration: 0.8, ease: 'power2.out',
         scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
       });
     });
 
     gsap.utils.toArray('.gsap-fade-right').forEach(el => {
-      gsap.to(el, {
-        opacity: 1, x: 0, duration: 0.85, ease: 'power3.out',
+      gsap.from(el, {
+        opacity: 0, x: 40, duration: 0.8, ease: 'power2.out',
         scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
       });
     });
 
     gsap.utils.toArray('.gsap-scale').forEach((el, i) => {
-      gsap.to(el, {
-        opacity: 1, scale: 1, duration: 0.7, delay: i * 0.12, ease: 'back.out(1.4)',
+      gsap.from(el, {
+        opacity: 0, scale: 0.9, duration: 0.65, delay: i * 0.1, ease: 'back.out(1.4)',
         scrollTrigger: { trigger: el, start: 'top 90%', toggleActions: 'play none none none' }
       });
     });

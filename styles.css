@@ -168,15 +168,21 @@ body.dark-mode .navbar-toggler-icon { filter: invert(1) brightness(2) !important
   color: #ffffff !important;
   border: none;
   font-weight: 600;
-  padding: 0.75rem 1.75rem;
+  padding: clamp(0.6rem, 2vw, 0.75rem) clamp(1rem, 3.5vw, 1.75rem);
+  font-size: clamp(0.85rem, 2.2vw, 1.05rem);
   border-radius: var(--radius-md);
   box-shadow: 0 4px 12px rgba(124, 58, 237, 0.25);
   transition: var(--transition);
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
   cursor: pointer;
   text-decoration: none !important;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  word-break: break-word;
 }
 .btn-grad:hover {
   background: var(--grad-hover);
@@ -191,13 +197,20 @@ body.dark-mode .navbar-toggler-icon { filter: invert(1) brightness(2) !important
   color: var(--text) !important;
   border: 2px solid var(--border);
   font-weight: 600;
-  padding: 0.75rem 1.75rem;
+  padding: clamp(0.6rem, 2vw, 0.75rem) clamp(1rem, 3.5vw, 1.75rem);
+  font-size: clamp(0.85rem, 2.2vw, 1.05rem);
   border-radius: var(--radius-md);
   transition: var(--transition);
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
   cursor: pointer;
+  text-decoration: none !important;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
   text-decoration: none !important;
 }
 .btn-outline-custom:hover {
@@ -417,9 +430,10 @@ body.dark-mode .hero-btn-secondary:hover { background: rgba(19,25,43,0.95); bord
   z-index: 2;
 }
 @media (max-width: 1199px) { .hero-right { height: 576px; } }
-@media (max-width: 991px) { .hero-right { height: 516px; margin-top: 1rem; } }
-@media (max-width: 767px) { .hero-right { height: 456px; margin-top: 0.5rem; } }
-@media (max-width: 480px) { .hero-right { height: 390px; } }
+@media (max-width: 991px) { .hero-right { height: 530px; margin-top: 1rem; } }
+@media (max-width: 767px) { .hero-right { height: 500px; margin-top: 0.75rem; } }
+@media (max-width: 480px) { .hero-right { height: 440px; margin-top: 0.5rem; } }
+@media (max-width: 380px) { .hero-right { height: 400px; } }
 @media (min-width: 1400px) { .hero-right { height: 696px; } }
 
 .hero-dots {
@@ -863,12 +877,40 @@ body.dark-mode .faq-item { border-color: rgba(255,255,255,0.12); }
   background: var(--card-bg);
   border: 1.5px solid rgba(15,23,42,0.12);
   border-radius: var(--radius-lg);
-  padding: 2.5rem;
+  padding: 2.25rem;
   box-shadow: 0 10px 30px rgba(0,0,0,0.06);
 }
+@media (max-width: 575.98px) {
+  .contact-card {
+    padding: 1.35rem 1.15rem;
+  }
+}
 body.dark-mode .contact-card { border-color: rgba(255,255,255,0.12); }
-.contact-info-item { display: flex; align-items: center; gap: 1rem; font-size: 1rem; color: var(--text); }
-.contact-info-item img, .contact-info-item i { width: 32px; height: 32px; font-size: 1.4rem; color: var(--primary); display: flex; align-items: center; justify-content: center; }
+.contact-info-item { 
+  display: flex; 
+  align-items: flex-start; 
+  gap: 0.9rem; 
+  font-size: 1rem; 
+  color: var(--text);
+  word-break: break-word;
+}
+.contact-info-icon {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(26,86,219,0.08);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+body.dark-mode .contact-info-icon {
+  background: rgba(124,58,237,0.15);
+  color: var(--accent);
+}
+.contact-info-item img, .contact-info-item i { flex-shrink: 0; }
 .form-control-custom {
   background-color: var(--card-bg);
   border: 1.5px solid rgba(15,23,42,0.14);
