@@ -541,11 +541,11 @@ body.dark-mode .hero-btn-video:hover {
   z-index: 2;
 }
 
-@media (max-width: 1199px) { .hero-right { height: 650px; } }
-@media (max-width: 991px) { .hero-right { height: 620px; margin-top: 1rem; } }
-@media (max-width: 767px) { .hero-right { height: 600px; margin-top: 0.75rem; } }
-@media (max-width: 480px) { .hero-right { height: 550px; margin-top: 0.5rem; } }
-@media (max-width: 380px) { .hero-right { height: 490px; } }
+@media (max-width: 1199px) { .hero-right { height: 640px; } }
+@media (max-width: 991px) { .hero-right { height: 580px; margin-top: 1rem; } }
+@media (max-width: 767px) { .hero-right { height: 560px; margin-top: 1rem; } }
+@media (max-width: 480px) { .hero-right { height: 500px; margin-top: 0.75rem; } }
+@media (max-width: 380px) { .hero-right { height: 460px; } }
 @media (min-width: 1400px) { .hero-right { height: 740px; } }
 
 /* Dot grid pattern */
