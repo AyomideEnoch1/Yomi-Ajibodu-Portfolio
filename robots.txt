@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yomi-ajibodu-portfolio.vercel.app/sitemap.xml
+Sitemap: https://yomiajibodu.com/sitemap.xml
