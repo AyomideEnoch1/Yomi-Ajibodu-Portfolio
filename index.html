@@ -251,6 +251,102 @@
           <i class="bi bi-grid-3x3-gap-fill me-2"></i> View All 3 Portfolio Case Studies
         </a>
       </div>
+  <!-- ═══════════════════════════════════════════════
+       TESTIMONIALS & RECOMMENDATIONS
+       ═══════════════════════════════════════════════ -->
+  <section id="testimonials" class="testimonial-section-modern">
+    <div class="container">
+      
+      <div class="row align-items-end mb-4">
+        <div class="col-md-8">
+          <div class="testimonial-header-badge">
+            <span class="testimonial-stars-green"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+            <span>5.0 Verified Endorsements &amp; Peer Reviews</span>
+          </div>
+          <h2 class="section-heading mb-2">Trusted by Educators &amp; Leaders</h2>
+          <p class="text-secondary mb-0" style="max-width: 580px;">Read feedback and recommendations from school directors, HR leads, and educational partners Yomi has collaborated with.</p>
+        </div>
+        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+          <div class="d-inline-flex gap-2">
+            <button class="testimonial-nav-btn" onclick="scrollTestimonialTrack(-1)" title="Previous Testimonial"><i class="bi bi-arrow-left"></i></button>
+            <button class="testimonial-nav-btn" onclick="scrollTestimonialTrack(1)" title="Next Testimonial"><i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials Horizontal Scroll Track -->
+      <div class="testimonial-track-wrap" id="testimonialTrack">
+
+        <!-- Card 1 -->
+        <div class="testimonial-card-modern">
+          <div>
+            <div class="testimonial-stars-green mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote-text">"Yomi's approach to curriculum design and standards alignment transformed how our teachers plan and deliver lessons. Her structured frameworks made complex learning objectives clear and actionable for our faculty."</p>
+          </div>
+          <div class="testimonial-author-wrap">
+            <div class="testimonial-avatar">PV</div>
+            <div>
+              <div class="testimonial-author-name">Dr. Patricia Vance</div>
+              <div class="testimonial-author-role">Director of Academics · Royal Choice Schools</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="testimonial-card-modern">
+          <div>
+            <div class="testimonial-stars-green mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote-text">"Working with Yomi on our employee onboarding program was a game changer. She translated performance gaps into a seamless 30-60-90 day learning journey that significantly reduced time-to-productivity for new hires."</p>
+          </div>
+          <div class="testimonial-author-wrap">
+            <div class="testimonial-avatar">MB</div>
+            <div>
+              <div class="testimonial-author-name">Marcus Bennett</div>
+              <div class="testimonial-author-role">Senior L&amp;D Lead · RoyalFeel Learning</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="testimonial-card-modern">
+          <div>
+            <div class="testimonial-stars-green mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote-text">"Yomi’s facilitator guides and teacher workshops are among the best I have experienced. She brings adult learning theory to life with practical strategies teachers can apply in the classroom immediately."</p>
+          </div>
+          <div class="testimonial-author-wrap">
+            <div class="testimonial-avatar">GA</div>
+            <div>
+              <div class="testimonial-author-name">Mrs. Grace Adebayo</div>
+              <div class="testimonial-author-role">Principal &amp; Staff Development Lead</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="testimonial-card-modern">
+          <div>
+            <div class="testimonial-stars-green mb-3">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote-text">"Her early literacy workbook series and structured learning materials for young children demonstrate an exceptional grasp of instructional sequencing and learner engagement."</p>
+          </div>
+          <div class="testimonial-author-wrap">
+            <div class="testimonial-avatar">RF</div>
+            <div>
+              <div class="testimonial-author-name">Royal Feel Publications</div>
+              <div class="testimonial-author-role">Editorial Board &amp; Publishing Partners</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
     </div>
   </section>
 
@@ -437,6 +533,14 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
 
   <script>
+    // Testimonial Scroll Controls
+    function scrollTestimonialTrack(direction) {
+      const track = document.getElementById('testimonialTrack');
+      if (track) {
+        track.scrollBy({ left: direction * 360, behavior: 'smooth' });
+      }
+    }
+
     // Scroll to top
     const scrollTopBtn = document.getElementById('scrollTop');
     window.addEventListener('scroll', () => { scrollTopBtn.classList.toggle('visible', window.scrollY > 400); });
