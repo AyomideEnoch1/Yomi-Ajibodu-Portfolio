@@ -1098,6 +1098,84 @@ body.dark-mode .faq-item { border-color: rgba(255,255,255,0.12); }
 .faq-answer.open { max-height: 350px; padding: 0 1.6rem 1.35rem; }
 
 /* =====================================================================
+   MODERN CONNECT / GET IN TOUCH SECTION (About Page)
+   ===================================================================== */
+.connect-card-modern {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-xl);
+  padding: 3rem 2rem;
+  box-shadow: var(--shadow-lg);
+}
+.connect-item-card {
+  background: var(--section-alt);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.connect-item-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent);
+}
+.connect-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--grad);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 14px rgba(26, 86, 219, 0.25);
+  flex-shrink: 0;
+}
+.connect-icon-box.availability-box {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+}
+.connect-item-card strong {
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+.connect-item-card span, .connect-item-card a {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  word-break: break-word;
+}
+.connect-item-card a:hover {
+  color: var(--accent);
+}
+@media (max-width: 575.98px) {
+  .connect-card-modern {
+    padding: 1.75rem 1rem;
+  }
+  .connect-item-card {
+    padding: 1.25rem 1rem;
+  }
+  .connect-icon-box {
+    width: 44px;
+    height: 44px;
+    font-size: 1.15rem;
+  }
+}
+
+/* =====================================================================
    CONTACT
    ===================================================================== */
 .contact-card {
