@@ -1631,6 +1631,12 @@ a, button, input, select, textarea {
   .cred-badge { font-size: 0.85rem; padding: 0.5rem 0.9rem; }
   .expertise-card { padding: 1.5rem; }
   .resume-embed-container iframe { height: 50vh; min-height: 400px; }
+  
+  /* Hide Contact Nav Item in Mobile Drawer */
+  .navbar-nav .nav-item-contact,
+  .navbar-nav .nav-item:has(a[href*="contact.html"]) {
+    display: none !important;
+  }
 }
 
 @media (max-width: 575.98px) {
