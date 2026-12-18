@@ -119,11 +119,6 @@
           <div class="hero-shape hero-shape-primary"></div>
           <img src="image/yomi-hero-portrait.png" alt="Yomi Ajibodu, M.Ed., Curriculum &amp; Learning Designer" class="hero-portrait-img">
 
-          <!-- Availability Badge -->
-          <div class="hero-live-badge">
-            <span class="hero-live-dot"></span> Available for Remote Roles
-          </div>
-
           <!-- Mini Portfolio Preview Card -->
           <a href="portfolio.html" class="hero-mini-video-card">
             <div class="mini-play-btn"><i class="bi bi-grid-3x3-gap"></i></div>
@@ -582,6 +577,7 @@
       'Developing Performance Support Tools',
       'Aligning Learning to Business Outcomes'
     ];
+    window.words = words;
     let wordIndex = 0, charIndex = 0, isDeleting = false;
     function typeEffect() {
       const typingElem = document.getElementById('typing');
@@ -752,5 +748,6 @@
       initLightbox();
     });
   </script>
+  <script src="cms/cms-loader.js"></script>
 </body>
 </html>

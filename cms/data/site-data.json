@@ -1,0 +1,585 @@
+{
+  "meta": {
+    "version": 1,
+    "lastUpdated": "2026-12-14T21:25:00Z",
+    "updatedBy": "admin"
+  },
+  "theme": {
+    "preset": "royal-indigo",
+    "primary": "#1a56db",
+    "accent": "#7c3aed",
+    "gradStart": "#3065a1",
+    "gradEnd": "#ae1ee7",
+    "lightBg": "#f8fafc",
+    "lightSectionAlt": "#f1f5f9",
+    "lightCardBg": "#ffffff",
+    "lightText": "#0f172a",
+    "darkBg": "#0b0f19",
+    "darkSectionAlt": "#121829",
+    "darkCardBg": "#13192b",
+    "fontPair": "poppins",
+    "radiusStyle": "balanced",
+    "defaultMode": "light",
+    "showDarkToggle": true
+  },
+  "global": {
+    "brandName": "Yomi Ajibodu",
+    "fullName": "Yomi Ajibodu, M.Ed.",
+    "tagline": "Curriculum & Learning Designer",
+    "secondaryRole": "Instructional Designer / L&D",
+    "email": "Royalfeelng@gmail.com",
+    "phone": "302-319-4049",
+    "phoneRaw": "3023194049",
+    "whatsappNumber": "2348027748585",
+    "location": "Lagos, Nigeria",
+    "locationFull": "Lagos, Nigeria (Global Remote)",
+    "availability": "Available for Remote Roles",
+    "availabilityDetail": "Available for Remote Roles · Open to Contract & Full-Time",
+    "calendlyUrl": "https://calendly.com/yomiajibodu",
+    "formspreeUrl": "https://formspree.io/f/myknggla",
+    "resumePdfPath": "resume.pdf",
+    "resumeUpdatedLabel": "PDF Format · Updated 2025",
+    "copyright": "© 2025 Yomi Ajibodu. All rights reserved.",
+    "chatGreeting": "Hi! How can I help? Ask about learning design services, remote opportunities, or curriculum consulting.",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/oluwayomi-ajibodu-6128a228b?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "youtube": "https://youtube.com/@yomiajibodu?si=ofAuA--UgqbT9U2-",
+      "tiktok": "https://www.tiktok.com/@yomi.ajibodu?_r=1&_t=ZP-94Kf66LfWYR",
+      "facebook": "https://www.facebook.com/share/1BZFVyGYr7/?mibextid=wwXIfr"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Yomi Ajibodu | Curriculum & Learning Designer | Instructional Designer",
+      "description": "Yomi Ajibodu, M.Ed. — Curriculum & Learning Designer and Instructional Designer. Designing learner-centered curriculum, training, and digital learning experiences for schools, organizations, and workforce development."
+    },
+    "portfolio": {
+      "title": "Selected Learning Design Work | Yomi Ajibodu",
+      "description": "Portfolio of curriculum design, instructional design, training, and digital learning solutions by Yomi Ajibodu, M.Ed."
+    },
+    "expertise": {
+      "title": "Expertise & Learning Design Practice | Yomi Ajibodu",
+      "description": "Twenty years of curriculum development and instructional design across K-12, corporate training, and digital environments."
+    },
+    "about": {
+      "title": "About Yomi Ajibodu | Curriculum & Learning Designer",
+      "description": "Learn about Yomi Ajibodu, M.Ed. — Educator, Learning Designer, and Curriculum Architect with 20+ years of experience."
+    },
+    "resume": {
+      "title": "Resume | Yomi Ajibodu — Curriculum & Learning Designer",
+      "description": "Download or view the professional resume of Yomi Ajibodu, M.Ed. — Curriculum & Learning Designer and Instructional Designer with 20+ years of experience."
+    },
+    "contact": {
+      "title": "Contact | Yomi Ajibodu — Curriculum & Learning Designer",
+      "description": "Connect with Yomi Ajibodu for curriculum consulting, instructional design projects, or remote L&D roles."
+    }
+  },
+  "home": {
+    "heroBadge": "M.Ed. | Curriculum & Learning Designer",
+    "heroEyebrow": "YOMI AJIBODU, M.Ed.",
+    "heroHighlight": "Curriculum & Learning",
+    "heroTitleSuffix": "Designer",
+    "heroDescription": "I turn complex topics and learning goals into clear, engaging, results-driven experiences including curriculum, instructor-led training, digital learning, assessments, and performance support.",
+    "heroPortrait": "image/yomi-hero-portrait.png",
+    "typingWords": [
+      "Designing Learner-Centered Curriculum",
+      "Building Instructor-Led Training Programs",
+      "Creating Digital Learning Experiences",
+      "Developing Performance Support Tools",
+      "Aligning Learning to Business Outcomes"
+    ],
+    "trustItems": [
+      "20+ Yrs Experience",
+      "M.Ed. Educator",
+      "Instructional Designer"
+    ],
+    "credibilityItems": [
+      { "icon": "bi-award-fill", "text": "20+ Years in Education & Leadership" },
+      { "icon": "bi-journal-richtext", "text": "Curriculum Development" },
+      { "icon": "bi-laptop", "text": "Learning Design" },
+      { "icon": "bi-people-fill", "text": "Training & Development" },
+      { "icon": "bi-building", "text": "Educational Leadership" }
+    ],
+    "portfolioSection": {
+      "label": "Selected Work",
+      "heading": "Learning Design Portfolio",
+      "subtitle": "A selection of curriculum, instructional design, training, and digital learning solutions developed to address real learning and performance needs."
+    },
+    "expertiseSection": {
+      "label": "What I Do",
+      "heading": "Core Expertise",
+      "subtitle": "Practical, evidence-based learning design across curriculum, corporate training, and digital learning built on 20+ years of experience.",
+      "cards": [
+        {
+          "icon": "bi-journal-richtext",
+          "title": "Curriculum Design",
+          "description": "Standards-aligned curriculum planning, scope & sequence, learning objectives, lesson frameworks, and assessment design for K–12 and higher education.",
+          "bullets": [
+            "Curriculum mapping & alignment",
+            "Learning objectives & outcomes",
+            "Assessment & evaluation design"
+          ]
+        },
+        {
+          "icon": "bi-people-fill",
+          "title": "Training & Development",
+          "description": "Corporate learning programs built for adult learners, covering needs analysis, facilitation, employee onboarding, leadership development, and instructor-led training.",
+          "bullets": [
+            "Employee onboarding programs",
+            "Leadership & communication training",
+            "Training-of-trainers (TOT)"
+          ]
+        },
+        {
+          "icon": "bi-laptop",
+          "title": "Digital Learning Design",
+          "description": "eLearning storyboarding, microlearning modules, interaction design, performance support tools, and job aids for digital-first learning environments.",
+          "bullets": [
+            "eLearning & microlearning development",
+            "Storyboarding & interaction design",
+            "Job aids & performance support"
+          ]
+        }
+      ]
+    },
+    "aboutExcerpt": {
+      "image": "image/yomi-about-profile.png",
+      "name": "Yomi Ajibodu",
+      "subtitle": "M.Ed. | Curriculum & Learning Designer",
+      "label": "My Story",
+      "heading": "About Yomi",
+      "paragraphs": [
+        "I am a curriculum and learning designer with over 20 years of experience working with children, teenagers, educators, and organizations. With a master's degree in education and a background in instructional design and workforce training, I help schools, organizations, and teams create environments where people learn, grow, and perform.",
+        "My work focuses on designing practical learning experiences including standards-aligned curricula, corporate training, and digital modules. I bridge educational theory and workplace practice to deliver solutions that are clear, measurable, and effective."
+      ],
+      "quote": "Education is the bridge; I help people build it stronger."
+    },
+    "cta": {
+      "heading": "Ready to work together?",
+      "subtitle": "Whether you are hiring a remote learning designer, seeking curriculum consulting, or building a training program, let us connect."
+    }
+  },
+  "portfolio": {
+    "heroTitle": "Selected Learning Design Work",
+    "heroSubtitle": "A selection of curriculum, instructional design, training, and digital learning solutions developed to address real learning and performance needs.",
+    "projects": [
+      {
+        "id": "teacher-pd",
+        "title": "Teacher Professional Development",
+        "category": "teacher-pd",
+        "categoryLabel": "Teacher Training",
+        "audience": "K–12 Educators & School Leaders",
+        "description": "Instructor-led training packages, facilitator guides, interactive participant workbooks, and instructional coaching frameworks for educators.",
+        "image": "image/portfolio/teacher-pd.jpg",
+        "lightboxTitle": "Teacher Professional Development Experience",
+        "lightboxCaption": "Designing professional learning that empowers teachers and elevates classroom practice. Click to view full high-res preview.",
+        "tags": ["Facilitator Guides", "ILT Workshop", "Active Learning", "Coaching"],
+        "caseStudyUrl": "portfolio/teacher-pd.html",
+        "featuredOnHome": true
+      },
+      {
+        "id": "employee-onboarding",
+        "title": "Employee Onboarding Learning Program",
+        "category": "corporate",
+        "categoryLabel": "Corporate Learning",
+        "audience": "New Corporate Employees",
+        "description": "Adult learning journey design, 30-60-90 day performance support tools, and onboarding curriculum for organizational workforce development.",
+        "image": "image/portfolio/onboarding-cover.jpg",
+        "lightboxTitle": "Employee Onboarding Learning Program",
+        "lightboxCaption": "Adult learning journey design, performance support tools, and onboarding curriculum for Royal Choice Schools.",
+        "tags": ["Adult Learning", "ADDIE", "30-60-90 Roadmap", "L&D"],
+        "caseStudyUrl": "portfolio/employee-onboarding.html",
+        "featuredOnHome": true
+      },
+      {
+        "id": "early-literacy",
+        "title": "Early Literacy & Educational Publishing",
+        "category": "publishing",
+        "categoryLabel": "Educational Publishing",
+        "audience": "PreK–Grade 2 Learners",
+        "description": "Multi-sensory 8-step early literacy workbook design and Kindergarten high-frequency word learning program for Royal Feel Publications.",
+        "image": "image/portfolio/educational-publishing-cover.jpg",
+        "lightboxTitle": "Early Literacy & Educational Publishing",
+        "lightboxCaption": "Multi-sensory 8-step early literacy workbook design and Kindergarten high-frequency word learning program.",
+        "tags": ["Early Literacy", "Royal Feel Publications", "Sight Words", "K–2"],
+        "caseStudyUrl": "portfolio/early-literacy.html",
+        "featuredOnHome": true
+      }
+    ],
+    "process": {
+      "label": "Methodology",
+      "heading": "My Learning Design Process",
+      "subtitle": "A systematic, learner-centered process grounded in instructional design best practices and evidence-based frameworks.",
+      "steps": [
+        {
+          "icon": "bi-search",
+          "title": "1. Discover",
+          "description": "Needs analysis, target audience profiling, competency gap mapping, and defining clear, measurable performance goals."
+        },
+        {
+          "icon": "bi-vector-pen",
+          "title": "2. Design",
+          "description": "Storyboarding, learning architecture, backward design alignment, activity mapping, and assessment strategy drafting."
+        },
+        {
+          "icon": "bi-tools",
+          "title": "3. Develop",
+          "description": "Building curriculum materials, facilitator guides, participant workbooks, digital modules, job aids, and multimedia visual assets."
+        },
+        {
+          "icon": "bi-graph-up-arrow",
+          "title": "4. Evaluate",
+          "description": "Kirkpatrick level evaluation, pilot testing feedback, learner assessment analytics, and iterative content refinement."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Interested in collaborating on a learning project?",
+      "subtitle": "Whether you need curriculum design, instructional materials, or L&D expertise, let us build something effective together."
+    }
+  },
+  "testimonials": {
+    "heading": "Trusted by Educators & Leaders",
+    "subtitle": "Read feedback and recommendations from school directors, HR leads, and educational partners Yomi has collaborated with.",
+    "items": [
+      {
+        "id": "t1",
+        "author": "Dr. Patricia Vance",
+        "role": "Director of Academics · Royal Choice Schools",
+        "initials": "PV",
+        "rating": 5,
+        "quote": "Yomi's approach to curriculum design and standards alignment transformed how our teachers plan and deliver lessons. Her structured frameworks made complex learning objectives clear and actionable for our faculty.",
+        "visible": true
+      },
+      {
+        "id": "t2",
+        "author": "Marcus Bennett",
+        "role": "Senior L&D Lead · RoyalFeel Learning",
+        "initials": "MB",
+        "rating": 5,
+        "quote": "Working with Yomi on our employee onboarding program was a game changer. She translated performance gaps into a seamless 30-60-90 day learning journey that significantly reduced time-to-productivity for new hires.",
+        "visible": true
+      },
+      {
+        "id": "t3",
+        "author": "Mrs. Grace Adebayo",
+        "role": "Principal & Staff Development Lead",
+        "initials": "GA",
+        "rating": 5,
+        "quote": "Yomi’s facilitator guides and teacher workshops are among the best I have experienced. She brings adult learning theory to life with practical strategies teachers can apply in the classroom immediately.",
+        "visible": true
+      },
+      {
+        "id": "t4",
+        "author": "Royal Feel Publications",
+        "role": "Editorial Board & Publishing Partners",
+        "initials": "RF",
+        "rating": 5,
+        "quote": "Her early literacy workbook series and structured learning materials for young children demonstrate an exceptional grasp of instructional sequencing and learner engagement.",
+        "visible": true
+      }
+    ]
+  },
+  "about": {
+    "heroTitle": "About Yomi Ajibodu",
+    "heroSubtitle": "Educator. Learning Designer. Curriculum Architect.",
+    "storyLabel": "My Story",
+    "storyHeading": "A Career Built on Learning",
+    "profileImage": "image/yomi-about-profile.png",
+    "profileName": "Yomi Ajibodu, M.Ed.",
+    "profileTitle": "Curriculum & Learning Designer\nInstructional Designer",
+    "quickStats": [
+      { "icon": "bi-award-fill", "text": "M.Ed. in Education" },
+      { "icon": "bi-calendar-check-fill", "text": "20+ Years Experience" },
+      { "icon": "bi-geo-alt-fill", "text": "Lagos, Nigeria" },
+      { "icon": "bi-check-circle-fill", "text": "Available for Remote Roles" }
+    ],
+    "pullquote": "Education is the bridge; I help people build it stronger.",
+    "bioParagraphs": [
+      "I am a curriculum and learning designer with over 20 years of experience working with students, educators, parents, and organizations across Nigeria and the United States. With a Master's degree in Education and a background spanning instructional design, school leadership, and workforce training, I have devoted my career to creating environments where learning is meaningful, equitable, and effective.",
+      "My work began in K-12 classrooms and school leadership, where I developed a deep understanding of how to make curriculum work effectively in the classroom for both teachers and students. I led curriculum development at Royal Choice Schools, overseeing standards alignment, teacher training, and instructional quality across multiple grade levels.",
+      "As my career evolved, I brought those principles into corporate and organizational settings, designing onboarding programs, leadership training, and performance support tools that apply the same learner-centered philosophy I built in schools. Today, I work at the intersection of education and organizational learning, helping teams and institutions bridge the gap between knowledge and performance.",
+      "My approach is collaborative, practical, and grounded in research. Whether I am redesigning a school curriculum, building an employee onboarding journey, or developing a digital learning module, I start with the learner's background, goals, and growth."
+    ],
+    "credentials": [
+      {
+        "icon": "bi-mortarboard-fill",
+        "meta": "Academic Degree",
+        "title": "Master of Education (M.Ed.)",
+        "description": "Graduate degree in Education with focus on curriculum development, learning theory, and instructional methodology, establishing a strong foundation for curriculum design."
+      },
+      {
+        "icon": "bi-people-fill",
+        "meta": "Professional Experience",
+        "title": "20+ Years Teaching & Leadership",
+        "description": "Over two decades of hands-on experience in K-12 education, guiding students across multiple grade levels and leading school-wide instructional improvement initiatives."
+      },
+      {
+        "icon": "bi-journal-richtext",
+        "meta": "Core Competency",
+        "title": "Curriculum Design Expertise",
+        "description": "Deep expertise in standards-aligned curriculum design, scope & sequence development, lesson planning frameworks, and cross-curricular integration across subject areas."
+      },
+      {
+        "icon": "bi-laptop-fill",
+        "meta": "Design Practice",
+        "title": "Instructional Design Practice",
+        "description": "Applied ADDIE, SAM, and Bloom's Taxonomy frameworks to build engaging digital and blended learning experiences including digital modules and instructor-led workshops."
+      },
+      {
+        "icon": "bi-building-fill",
+        "meta": "Organizational Learning",
+        "title": "Corporate Training & L&D",
+        "description": "Designed onboarding journeys, leadership development programs, and performance support tools for organizations seeking to close skill gaps and elevate team performance."
+      },
+      {
+        "icon": "bi-star-fill",
+        "meta": "Leadership Role",
+        "title": "School Leadership at Royal Choice Schools",
+        "description": "Led curriculum development and teacher professional development at Royal Choice Schools, overseeing standards alignment and instructional quality across multiple grade levels and departments."
+      }
+    ],
+    "values": [
+      {
+        "icon": "bi-person-heart",
+        "title": "Learner-First Design",
+        "description": "Every learning experience I design begins with a deep understanding of who the learner is, what they need, and how they best engage."
+      },
+      {
+        "icon": "bi-bar-chart-line",
+        "title": "Evidence-Based Practice",
+        "description": "I ground every design decision in research, evaluation data, and proven learning frameworks like ADDIE, Bloom's Taxonomy, and Kirkpatrick."
+      },
+      {
+        "icon": "bi-tools",
+        "title": "Real-World Application",
+        "description": "Learning that cannot be applied is learning lost. I design experiences that connect directly to real tasks, performance, and measurable outcomes."
+      }
+    ],
+    "connect": {
+      "label": "Get in Touch",
+      "heading": "Let's Connect & Collaborate",
+      "subtitle": "Reach out directly for curriculum consulting, learning design projects, or workforce training."
+    },
+    "cta": {
+      "label": "What's Next?",
+      "heading": "Ready to Explore My Work?",
+      "subtitle": "Browse my portfolio to see learning design in action, or download my resume to learn more about my background and qualifications."
+    }
+  },
+  "expertise": {
+    "heroBadge": "20+ Years of Learning Design Excellence",
+    "heroTitle": "Expertise & Learning Design Practice",
+    "heroSubtitle": "Twenty years of curriculum development and instructional design across K–12, corporate training, and digital environments.",
+    "heroStats": [
+      { "value": "20+", "label": "Years Exp." },
+      { "value": "6", "label": "Core Domains" },
+      { "value": "K–12", "label": "to Corporate" }
+    ],
+    "areas": [
+      {
+        "icon": "bi-journal-richtext",
+        "title": "Curriculum Design",
+        "description": "Crafting structured, standards-aligned learning experiences from concept to classroom.",
+        "bullets": ["Standards alignment", "Scope & sequence", "Learning objectives", "Assessment design", "Curriculum mapping", "Lesson framework development"]
+      },
+      {
+        "icon": "bi-diagram-3",
+        "title": "Instructional Design",
+        "description": "Applying evidence-based models to architect learner journeys that drive real outcomes.",
+        "bullets": ["ADDIE model", "Bloom's Taxonomy", "Learning experience design", "Needs analysis", "Learner-centered design", "Universal Design for Learning (UDL)"]
+      },
+      {
+        "icon": "bi-people-fill",
+        "title": "Training & Development",
+        "description": "Designing workforce training that builds capability, confidence, and measurable performance.",
+        "bullets": ["Employee onboarding", "Leadership development", "Facilitator training", "Training-of-trainers (TOT)", "Workshop design", "Impact evaluation"]
+      },
+      {
+        "icon": "bi-laptop",
+        "title": "Digital Learning & eLearning",
+        "description": "Creating engaging digital experiences that scale across platforms and learner contexts.",
+        "bullets": ["Storyboarding", "Microlearning design", "Interaction design", "LMS administration", "Performance support tools", "Multimedia integration"]
+      },
+      {
+        "icon": "bi-building",
+        "title": "Educational Leadership",
+        "description": "Guiding institutions and teams toward learner-centered, data-informed educational excellence.",
+        "bullets": ["School curriculum development", "Teacher professional development", "Instructional coaching", "Accreditation support", "Strategic planning", "Educational program management"]
+      },
+      {
+        "icon": "bi-clipboard-data",
+        "title": "Assessment & Evaluation",
+        "description": "Measuring what matters — from learner mastery to program-level impact and ROI.",
+        "bullets": ["Formative & summative assessment", "Kirkpatrick evaluation model", "Learning analytics", "Rubric design", "Performance measurement", "Data-driven decision making"]
+      }
+    ],
+    "softwareTools": [
+      "Articulate Storyline",
+      "Google Workspace",
+      "Microsoft Office Suite",
+      "Canva",
+      "Zoom",
+      "LMS Platforms",
+      "Miro / Jamboard"
+    ],
+    "frameworks": [
+      "ADDIE",
+      "Backward Design",
+      "Bloom's Taxonomy",
+      "Kirkpatrick Model",
+      "UDL",
+      "SAM Model",
+      "Agile Learning Design"
+    ],
+    "philosophyQuote": "Designing learning that meets people where they are and drives real growth.",
+    "philosophyImage": "image/yomi-profile.png",
+    "philosophyCards": [
+      {
+        "icon": "bi-person-heart",
+        "title": "Learner-Centered",
+        "description": "Every design decision starts with the learner's needs and prior knowledge, creating practical experiences that connect directly to real tasks."
+      },
+      {
+        "icon": "bi-graph-up-arrow",
+        "title": "Evidence-Based",
+        "description": "I ground every design in proven cognitive science, learning theory, and continuous evaluation frameworks."
+      },
+      {
+        "icon": "bi-people-fill",
+        "title": "Collaborative",
+        "description": "Great learning design is never built in isolation. I work closely with subject-matter experts, stakeholders, and end-users to co-create solutions that are practical, adopted, and sustainable."
+      }
+    ],
+    "timeline": [
+      {
+        "icon": "bi-award-fill",
+        "year": "Foundation",
+        "title": "20+ Years in Education",
+        "description": "Two decades across K–12, higher education, and workforce settings designing effective learning."
+      },
+      {
+        "icon": "bi-building-fill",
+        "year": "School Leadership",
+        "title": "Royal Choice Schools Curriculum",
+        "description": "Led end-to-end curriculum development, aligning programs with national standards and improving academic outcomes schoolwide."
+      },
+      {
+        "icon": "bi-briefcase-fill",
+        "year": "Workforce",
+        "title": "Corporate Training & Workforce Dev.",
+        "description": "Designed and facilitated training for organizations from onboarding to leadership development."
+      },
+      {
+        "icon": "bi-person-badge-fill",
+        "year": "Consulting",
+        "title": "Instructional Design Consulting",
+        "description": "Partnered with schools, nonprofits, and companies as an independent consultant to audit, redesign, and strengthen learning programs."
+      },
+      {
+        "icon": "bi-laptop-fill",
+        "year": "Digital Era",
+        "title": "Digital Learning Design",
+        "description": "Creating scalable eLearning experiences, microlearning modules, and interactive digital content that meets learners anywhere, anytime."
+      }
+    ],
+    "cta": {
+      "heading": "Ready to design something together?",
+      "subtitle": "Whether you need curriculum built from scratch, an eLearning course, or a training strategy, let us discuss how to achieve your goals."
+    }
+  },
+  "resume": {
+    "heroTitle": "Professional Resume",
+    "heroSubtitle": "Yomi Ajibodu, M.Ed. | Curriculum & Learning Designer | Instructional Designer | 20+ Years Experience",
+    "embedUrl": "https://docs.google.com/document/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms/preview",
+    "downloadCardTitle": "Download Resume",
+    "downloadCardDesc": "Get the complete ATS-ready PDF resume formatted for Curriculum Designer, Instructional Designer, and L&D roles.",
+    "summary": "Accomplished Curriculum & Learning Designer with over 20 years of experience designing learner-centered curriculum, adult workforce training programs, instructor-led workshops, and digital learning experiences. Master of Education (M.Ed.) graduate skilled in ADDIE, Backward Design, Bloom's Taxonomy, and Kirkpatrick evaluation. Proven track record leading curriculum innovation at Royal Choice Schools and delivering impactful L&D solutions for corporate and school communities.",
+    "experience": [
+      {
+        "role": "Curriculum & Instructional Design Consultant",
+        "period": "2020 – Present",
+        "organization": "Independent Consulting · United States & International",
+        "bullets": [
+          "Design standards-aligned curriculum maps, learning objectives, and assessment rubrics for educational institutions.",
+          "Develop structured onboarding curriculum, facilitator guides, and job aids for corporate workforce development.",
+          "Conduct needs analysis and design interactive microlearning modules and storyboards for adult learners."
+        ]
+      },
+      {
+        "role": "Lead Curriculum Developer & Educator",
+        "period": "Royal Choice Schools",
+        "organization": "Educational Leadership & Instruction",
+        "bullets": [
+          "Spearheaded full K–12 curriculum development, scope & sequence alignment, and lesson framework design.",
+          "Designed and facilitated teacher professional development programs, improving classroom teaching consistency.",
+          "Evaluated learning outcomes using formative and summative assessment tools to drive student achievement."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Education (M.Ed.)",
+        "institution": "Advanced Educational Leadership & Learning Design"
+      },
+      {
+        "degree": "Certified Family Life Educator",
+        "institution": "Family Development & Educational Coaching"
+      }
+    ],
+    "competencies": [
+      "Curriculum Design",
+      "Instructional Design",
+      "Learning Experience Design (LXD)",
+      "ADDIE Model",
+      "Adult Learning",
+      "Employee Onboarding",
+      "eLearning Development",
+      "Storyboarding",
+      "Needs Analysis",
+      "Assessment Design",
+      "Kirkpatrick Evaluation",
+      "Performance Support"
+    ],
+    "cta": {
+      "heading": "Ready to discuss a role or project?",
+      "subtitle": "I am available for full-time remote roles, contract instructional design, and curriculum consulting."
+    }
+  },
+  "contact": {
+    "heroTitle": "Let's Work Together",
+    "heroSubtitle": "Whether you are hiring a learning designer, need curriculum consulting, or want to discuss a project, I would love to connect.",
+    "connectHeading": "Connect with Yomi",
+    "connectDescription": "Ready to start a conversation? Whether you represent a school, corporate organization, or hiring team, let us discuss how I can support your goals.",
+    "formHeading": "Let's Start a Conversation",
+    "formDescription": "Fill out the form below and I'll get back to you within 2 business days.",
+    "inquiryTopics": [
+      "Curriculum Design Consulting",
+      "Instructional Design Services",
+      "Remote L&D Role Inquiry",
+      "Speaking Engagement",
+      "Teacher Professional Development",
+      "General Inquiry"
+    ],
+    "scheduleHeading": "Schedule a Free Discovery Call",
+    "scheduleSubtitle": "Pick a time that works for you. Let's spend 30 minutes exploring how I can support your learning design goals.",
+    "faqs": [
+      {
+        "question": "What types of projects do you take on?",
+        "answer": "I work on a wide range of learning design projects including K-12 curriculum development, corporate training programs, eLearning course design (Articulate Storyline & Rise, Adobe Captivate), onboarding systems, teacher professional development, instructional consulting, and workforce readiness programs. Whether it's a standalone deliverable or an ongoing engagement, I bring structured design thinking and learner-centered methodology to every project."
+      },
+      {
+        "question": "Do you work remotely?",
+        "answer": "Absolutely. I am based in Lagos, Nigeria, and work fully remotely with clients and organizations globally. I collaborate with teams across different time zones using tools like Zoom, Google Workspace, Slack, and Asana. I operate remote-first and am open to both international and local engagements."
+      },
+      {
+        "question": "How does an engagement typically begin?",
+        "answer": "Every engagement starts with a 30-minute discovery call where we explore your goals, challenges, audience, and timeline. From there, I conduct a thorough needs assessment and deliver a tailored proposal outlining scope, deliverables, and pricing. Once aligned, we kick off with a clear project plan so you always know what to expect at every stage."
+      },
+      {
+        "question": "What makes your approach unique?",
+        "answer": "With 20+ years of experience spanning both classroom teaching and corporate learning & development, I bring a rare blend of pedagogical depth and practical business acumen to every project. I'm trained in evidence-based instructional design frameworks (ADDIE, Backwards Design, UDL) and I approach every engagement with the learner at the center of design decisions. The result is learning experiences that are engaging, measurable, and aligned to real outcomes."
+      }
+    ]
+  }
+}

@@ -1,1 +1,6 @@
 .vercel
+cms/data/auth.php
+cms/data/.local-auth.json
+cms/data/ratelimit.json
+cms/data/backups/*.json
+*.zip

@@ -5,10 +5,14 @@ RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# Remove .html extension for clean URLs
+# Remove .html extension for clean URLs (skip /cms and /admin)
+RewriteCond %{REQUEST_URI} !^/cms/
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.html -f
 RewriteRule ^(.*)$ $1.html [L,QSA]
+
+# Ensure /admin redirects to /admin/ so relative CSS/JS/API paths resolve properly
+RewriteRule ^admin$ /admin/ [R=301,L]
 
 # Custom 404 Error Page
 ErrorDocument 404 /index.html
